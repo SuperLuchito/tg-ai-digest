@@ -1,0 +1,9 @@
+# Core
+telethon==1.36.0
+requests>=2.31.0
+python-dateutil>=2.9.0.post0
+tzdata>=2024.1
+python-dotenv>=1.0.1   # чтобы config.py мог читать .env
+
+# Optional (для ускорения Telethon; можно раскомментировать)
+# cryptg>=0.4.0
